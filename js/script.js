@@ -27,7 +27,7 @@ mainNav.querySelectorAll('a').forEach(link => {
 });
 
 /* ---- Gallery data ---- */
-const GALLERY_COUNT = 49;
+const GALLERY_COUNT = 64;
 const captions = [
   'Team huddle before the match', 'Sparks squad ready for tournament day',
   'Community netball session', 'Team photo after a strong performance',
@@ -53,7 +53,22 @@ const captions = [
   'Sparks netball squad together', 'Match day energy at Sparks',
   'Sparks players supporting one another', 'Another highlight from the Sparks season',
   'Sparks netball in full swing', 'Friendships built through netball',
-  'Sparks squad ready to take on the court'
+  'Sparks squad ready to take on the court',
+  'Sparks team lined up before a Legacy Cup match',
+  'Match action at the Sparks Legacy Netball Cup',
+  'Sparks players seated together courtside',
+  'Teams lined up in position bibs at the Legacy Cup',
+  'Opposing squad lined up at the Legacy Cup',
+  'Sparks players celebrating together with raised hands',
+  'Trophy presentation at the Sparks Legacy Netball Cup',
+  'Winning team posing with their flag and trophy',
+  'Lifting the Legacy Cup trophy',
+  'Organisers and guests at the Legacy Cup',
+  'Team celebrating with the trophy on stage',
+  'Medal-winning squad at the Legacy Cup',
+  'Team photo with trophies at the Legacy Cup',
+  'Teams and supporters together after the final',
+  'Medal ceremony at the Sparks Legacy Netball Cup'
 ];
 
 const galleryGrid = document.getElementById('galleryGrid');
