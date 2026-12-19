@@ -451,7 +451,7 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; }
 .achievements-grid {
   margin-top: 48px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 28px;
   align-items: stretch;
 }
