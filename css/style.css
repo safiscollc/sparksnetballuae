@@ -450,12 +450,14 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; }
 }
 .achievements-grid {
   margin-top: 48px;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 28px;
   align-items: stretch;
 }
 .achievement-photo {
+  flex: 0 1 calc((100% - 56px) / 3);
   position: relative;
   border-radius: var(--radius);
   overflow: hidden;
@@ -666,7 +668,7 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; }
 @media (max-width: 980px) {
   .about-grid, .vision-grid { grid-template-columns: 1fr; gap: 40px; }
   .about-media { order: -1; }
-  .achievements-grid { grid-template-columns: 1fr; }
+  .achievement-photo { flex-basis: 100%; }
   .offer-grid { grid-template-columns: repeat(2, 1fr); }
   .event-details { grid-template-columns: 1fr; }
   .event-cover-duo { grid-template-columns: repeat(2, 1fr); }
